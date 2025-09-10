@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concesionaria de Motos Deportivas</title>
+    <!-- Enlace a los estilos principales -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- ================= HEADER Y MENÚ DE NAVEGACIÓN ================= -->
+    <header>
+        <div class="header-container">
+            <h1>Concesionaria de Motos Deportivas</h1>
+            <nav>
+                <ul class="menu">
+                    <!-- Menú desplegable de marcas -->
+                    <li class="dropdown">
+                        <a href="#" id="marcasBtn">Marcas</a>
+                        <ul class="dropdown-list" id="marcasLista">
+                            <li>Yamaha</li>
+                            <li>Honda</li>
+                            <li>Kawasaki</li>
+                            <li>Suzuki</li>
+                            <li>BMW</li>
+                            <li>Ducati</li>
+                        </ul>
+                    </li>
+                    <!-- Botones de navegación a secciones -->
+                    <li>
+                        <a href="#" id="ubicacionesBtn">Ubicaciones Físicas</a>
+                    </li>
+                    <li>
+                        <a href="#" id="carritoBtn">Carrito de Compra</a>
+                    </li>
+                    <li>
+                        <a href="#" id="equipoBtn">Equipo de Protección</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= PORTADA CON VIDEO DE FONDO ================= -->
+    <section class="portada-inicio">
+        <div class="video-fondo">
+            <!-- Video promocional de fondo (solo portada) -->
+            <iframe src="https://www.youtube.com/embed/wGPqIv8ppqY?autoplay=1&mute=1&controls=0&loop=1&playlist=wGPqIv8ppqY&modestbranding=1&showinfo=0&rel=0" 
+                title="Kawasaki Ninja H2R" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+        <div class="mensaje-portada">
+            <h1>Potencia sin límites: Kawasaki Ninja H2R</h1>
+            <p>Bienvenido a la concesionaria de motos deportivas</p>
+            <!-- Botón para ir a la sección de motos -->
+            <a href="#seccionMotos" class="btn-ir-motos">Ver motos</a>
+        </div>
+    </section>
+
+    <main>
+        <!-- ================= SECCIÓN DE MOTOS DISPONIBLES ================= -->
+        <section class="tarjetas-motos" id="seccionMotos">
+            <h2>Motos Disponibles</h2>
+            <div class="motos-lista">
+                <!-- Tarjetas de motos, cada una con su información -->
+                <div class="card yamaha">
+                    <h3><a href="img/r1.jpg">Yamaha R1</a></h3>
+                    <p>Motor: 998cc, Potencia: 200hp</p>
+                    <p>Precio: $17,499</p>
+                </div>
+                <div class="card honda">
+                    <h3><a href="img/honda_fireblade_01.webp">Honda CBR1000RR</a></h3>
+                    <p>Motor: 999cc, Potencia: 189hp</p>
+                    <p>Precio: $16,499</p>
+                </div>
+                <div class="card kawasaki">
+                    <h3><a href="img/zx10.jpg">Kawasaki ZX10R</a></h3>
+                    <p>Motor: 998cc, Potencia: 200hp</p>
+                    <p>Precio: $18,999</p>
+                </div>
+                <div class="card suzuki">
+                    <h3><a href="img/gsx.webp">Suzuki GSX-R1000</a></h3>
+                    <p>Motor: 999cc, Potencia: 199hp</p>
+                    <p>Precio: $15,999</p>
+                </div>
+                <div class="card bmw">
+                    <h3><a href="img/s1000.jpg">BMW S1000RR</a></h3>
+                    <p>Motor: 999cc, Potencia: 205hp</p>
+                    <p>Precio: $19,995</p>
+                </div>
+                <div class="card ducati">
+                    <h3><a href="img/v4.webp">Ducati Panigale V4</a></h3>
+                    <p>Motor: 1103cc, Potencia: 214hp</p>
+                    <p>Precio: $21,995</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECCIÓN DE UBICACIÓN FÍSICA (MAPA) ================= -->
+        <section class="ubicacion-fisica" id="seccionUbicacion">
+            <div class="mapa-card">
+                <h2>Nuestra Sede en Santa Marta</h2>
+                <div class="info-ubicacion">
+                    <p><strong>Dirección:</strong> Calle 123, Santa Marta, Magdalena</p>
+                    <p><strong>Teléfono:</strong> 123-456-7890</p>
+                    <p><strong>Email:</strong> info@sportsmotorcycledealership.com</p>
+                </div>
+                <!-- Mapa incrustado de OpenStreetMap -->
+                <div class="mapa-contenedor">
+                    <iframe 
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-74.225%2C11.185%2C-74.155%2C11.265&amp;layer=mapnik"
+                        allowfullscreen="" 
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECCIÓN DE CARRITO DE COMPRA ================= -->
+        <section class="carrito-compra" id="seccionCarrito">
+            <div class="carta-carrito">
+           
+                <!-- Formulario para datos de compra -->
+                <form class="formulario-carrito">
+                         <h2>Completa tu Compra</h2>
+                    <label for="nombreCompleto">Nombres y Apellidos:</label>
+                    <input type="text" id="nombreCompleto" name="nombreCompleto" required>
+                    
+                    <label for="telefono">Número de Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+                    
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" required>
+                    
+                    <label for="direccion">Dirección de Envío:</label>
+                    <input type="text" id="direccion" name="direccion" required>
+                    
+                    <label for="pago">Método de Pago:</label>
+                    <select id="pago" name="pago" required>
+                        <option value="">Selecciona</option>
+                        <option value="credito">Tarjeta de Crédito</option>
+                        <option value="debito">Tarjeta de Débito</option>
+                        <option value="efectivo">Efectivo contra entrega</option>
+                        <option value="paypal">PayPal</option>
+                    </select>
+                    
+                    <button type="submit">Enviar Pedido</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ================= SECCIÓN DE EQUIPO DE PROTECCIÓN ================= -->
+        <section class="equipo-proteccion" id="seccionEquipo">
+            <h2>Equipo de Protección</h2>
+            <div class="lista-equipo">
+                <!-- Tarjeta de casco -->
+                <div class="gear-card helmet">
+                    <img src="img/casco.webp" alt="Casco" class="gear-img">
+                    <h3>Casco</h3>
+                    <p>Cascos certificados para máxima protección y comodidad.</p>
+                </div>
+                <!-- Tarjeta de guantes -->
+                <div class="gear-card gloves">
+                    <img src="img/guantes.webp" alt="Guantes" class="gear-img">
+                    <h3>Guantes</h3>
+                    <p>Guantes duraderos para agarre y seguridad en todas las condiciones.</p>
+                </div>
+                <!-- Tarjeta de mono traje -->
+                <div class="gear-card suit">
+                    <img src="img/monotraje.jpg" alt="Mono Traje" class="gear-img">
+                    <h3>Mono Traje</h3>
+                    <p>Mono trajes de una pieza para protección integral y aerodinámica.</p>
+                </div>
+                <!-- Tarjeta de botas -->
+                <div class="gear-card boots">
+                    <img src="img/botas.jpg" alt="Botas" class="gear-img">
+                    <h3>Botas</h3>
+                    <p>Botas reforzadas para protección de tobillos y pies.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>Contáctanos: 123-456-7890</p>
+        <p>Email: info@sportsmotorcycledealership.com</p>
+        <p>Dirección: Calle 123, Ciudad Moto, BC 12345</p>
+    </footer>
+
+    <!-- ================= SCRIPTS DE NAVEGACIÓN Y MENÚ ================= -->
+    <script>
+    // Scroll suave a la sección correspondiente al hacer clic en el menú
+    document.getElementById('marcasBtn').addEventListener('click', function(e) {
+        e.preventDefault();
+        // Despliega el menú de marcas y hace scroll a la sección de motos
+        document.getElementById('seccionMotos').scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('marcasLista').classList.toggle('show');
+    });
+    document.getElementById('ubicacionesBtn').addEventListener('click', function(e) {
+        e.preventDefault();
+        // Hace scroll a la sección de ubicación física (mapa)
+        document.getElementById('seccionUbicacion').scrollIntoView({ behavior: 'smooth' });
+    });
+    document.getElementById('carritoBtn').addEventListener('click', function(e) {
+        e.preventDefault();
+        // Hace scroll a la sección del carrito de compra
+        document.getElementById('seccionCarrito').scrollIntoView({ behavior: 'smooth' });
+    });
+    document.getElementById('equipoBtn').addEventListener('click', function(e) {
+        e.preventDefault();
+        // Hace scroll a la sección de equipo de protección
+        document.getElementById('seccionEquipo').scrollIntoView({ behavior: 'smooth' });
+    });
+    // Cierra el menú desplegable de marcas si se hace clic fuera de él
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.dropdown')) {
+            document.getElementById('marcasLista').classList.remove('show');
+        }
+    });
+    </script>
+</body>
+</html>
