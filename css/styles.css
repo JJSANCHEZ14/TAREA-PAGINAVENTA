@@ -839,7 +839,7 @@ footer {
 }
 
 /* ==================== RESPONSIVIDAD MEJORADA ==================== */
-@media (max-width: 900px) {
+@media (min-width: 400px) {
     .tarjetas-motos, .ubicacion-fisica, .carrito-compra, .equipo-proteccion {
         padding: 30px 0 30px 0;
         border-radius: 0 0 18px 18px;
